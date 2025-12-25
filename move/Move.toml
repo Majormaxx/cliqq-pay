@@ -1,0 +1,10 @@
+[package]
+name = "CliqPay"
+version = "0.1.0"
+upgrade_policy = "compatible"
+
+[addresses]
+cliq_pay = "0x46907898cd58024196a85294f80d68af6e6c246d95147b99546806148c8f9f74"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/movementlabsxyz/aptos-core.git", subdir = "aptos-move/framework/aptos-framework", rev = "movement" }

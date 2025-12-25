@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100">
+    <defs>
+        <linearGradient id="shield-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3DB4E8" />
+            <stop offset="100%" stop-color="#2196D3" />
+        </linearGradient>
+    </defs>
+    <!-- Shield icon (scaled down) -->
+    <g transform="translate(10, 10) scale(0.4)">
+        <path d="M100 10 L175 35 L175 90 C175 140 140 175 100 190 C60 175 25 140 25 90 L25 35 Z"
+            fill="url(#shield-grad)" />
+        <path d="M40 95 L70 95 L80 75 L95 115 L110 75 L120 95 L160 95" fill="none" stroke="white" stroke-width="6"
+            stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M108 35 L85 90 L102 90 L92 160 L130 85 L110 85 L120 35 Z" fill="white" />
+    </g>
+    <!-- CliqPay text -->
+    <text x="100" y="65" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700">
+        <tspan fill="#1A365D">Cliq</tspan>
+        <tspan fill="#33A9E0">Pay</tspan>
+    </text>
+</svg>

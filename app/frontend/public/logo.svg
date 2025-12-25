@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+    <defs>
+        <linearGradient id="shield-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3DB4E8" />
+            <stop offset="100%" stop-color="#2196D3" />
+        </linearGradient>
+        <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#33A9E0" flood-opacity="0.3" />
+        </filter>
+    </defs>
+    <!-- Shield shape with shadow -->
+    <path d="M100 10 L175 35 L175 90 C175 140 140 175 100 190 C60 175 25 140 25 90 L25 35 Z"
+        fill="url(#shield-gradient)" filter="url(#shadow)" />
+    <!-- Heartbeat/pulse line -->
+    <path d="M40 95 L70 95 L80 75 L95 115 L110 75 L120 95 L160 95" fill="none" stroke="white" stroke-width="6"
+        stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Lightning bolt -->
+    <path d="M108 35 L85 90 L102 90 L92 160 L130 85 L110 85 L120 35 Z" fill="white" />
+</svg>

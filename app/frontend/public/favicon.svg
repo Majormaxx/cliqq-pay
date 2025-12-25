@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="cliqpay-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3DB4E8"/>
+      <stop offset="100%" stop-color="#2196D3"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield shape -->
+  <path d="M16 2 L28 6 L28 14 C28 22 22 28 16 30 C10 28 4 22 4 14 L4 6 Z" fill="url(#cliqpay-gradient)"/>
+  <!-- Heartbeat line -->
+  <path d="M6 15 L11 15 L13 12 L15 18 L17 12 L19 15 L26 15" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Lightning bolt -->
+  <path d="M17 7 L13 14 L16 14 L14 24 L20 14 L17 14 L19 7 Z" fill="white"/>
+</svg>
