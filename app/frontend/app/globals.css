@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Poppins", "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-dark-bg: #0B0E11;
+  --color-dark-surface: #1A1D23;
+  --color-dark-card: #262B33;
+  
+  --color-neon-cyan: #00D4FF;
+  --color-neon-mint: #00FF88;
+  --color-neon-gold: #FFB800;
+  --color-neon-violet: #D946EF;
+  --color-neon-coral: #FF4D4D;
+
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+:root {
+  --primary-bg: #f8f9fa;
+  --secondary-bg: #ffffff;
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
+  --accent: #0066cc;
+}
+
+.dark {
+  --primary-bg: #0b0e11;
+  --secondary-bg: #1a1d23;
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --accent: #00d4ff;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--primary-bg)] text-[var(--text-primary)] transition-colors duration-300;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading font-bold;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply backdrop-blur-md border border-white/20 shadow-glass;
+  }
+
+  .glass-dark {
+    @apply bg-white/10 backdrop-blur-md border border-white/10 shadow-glass;
+  }
+
+  .neon-glow {
+    @apply shadow-[0_0_15px_rgba(0,212,255,0.4)] border-neon-cyan/50;
+  }
+
+  .neon-text {
+    @apply text-neon-cyan [text-shadow:0_0_10px_rgba(0,212,255,0.5)];
+  }
+
+  .btn-base {
+    @apply inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold transition-all duration-200 active:scale-95 disabled:opacity-50 disabled:pointer-events-none;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Glassmorphism helpers */
+  .bg-glass {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.1),
+      rgba(255, 255, 255, 0.05)
+    );
+  }
+}

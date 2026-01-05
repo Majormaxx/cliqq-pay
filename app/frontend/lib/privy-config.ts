@@ -38,17 +38,20 @@ export const privyConfig: PrivyClientConfig = {
   // Appearance customization
   appearance: {
     theme: 'dark',
-    accentColor: CLIQPAY_COLORS.primary,
-    logo: '/cliqpay-logo.svg',
+    accentColor: '#10B981' as `#${string}`,
+    logo: '/logo.svg',
     // Custom styling
     landingHeader: 'Welcome to CliqPay',
     loginMessage: 'Sign in to manage your cliques',
   },
 
   // Embedded wallets configuration
-  // Creates wallets for users who login with email/social without existing wallets
+  // Disabled for Movement blockchain - we use custodial accounts managed by our backend
+  // This also prevents conflicts with browser wallet extensions like MetaMask
   embeddedWallets: {
-    createOnLogin: 'users-without-wallets',
+    ethereum: {
+      createOnLogin: 'off',
+    },
   },
 
   // Legal configuration
